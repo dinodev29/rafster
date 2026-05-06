@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rafster - Premium Real Estate</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+        }
+        header {
+            background-color: #2c3e50;
+            color: white;
+            padding: 1rem 0;
+        }
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        nav a:hover {
+            text-decoration: underline;
+        }
+        #hero {
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1564013799919-ab600027ffc6?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80');
+            background-size: cover;
+            background-position: center;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: white;
+            padding: 2rem;
+        }
+        #hero h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+        #hero p {
+            font-size: 1.2rem;
+            margin-bottom: 2rem;
+            max-width: 600px;
+        }
+        .cta-button {
+            background-color: #e74c3c;
+            color: white;
+            padding: 1rem 2rem;
+            text-decoration: none;
+            border-radius: 5px;
+            font-size: 1.1rem;
+            transition: background-color 0.3s;
+        }
+        .cta-button:hover {
+            background-color: #c0392b;
+        }
+        #features {
+            padding: 4rem 2rem;
+            background-color: #f8f9fa;
+            text-align: center;
+        }
+        #features h2 {
+            font-size: 2.5rem;
+            margin-bottom: 2rem;
+        }
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .feature {
+            background: white;
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        .feature img {
+            width: 80px;
+            height: 80px;
+            margin-bottom: 1rem;
+        }
+        .feature h3 {
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+        }
+        #testimonials {
+            padding: 4rem 2rem;
+            background-color: #fff;
+            text-align: center;
+        }
+        #testimonials h2 {
+            font-size: 2.5rem;
+            margin-bottom: 2rem;
+        }
+        .testimonials-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .testimonial {
+            background: #f8f9fa;
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        .testimonial img {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            margin-bottom: 1rem;
+        }
+        .testimonial .rating {
+            color: #f39c12;
+            margin-bottom: 1rem;
+        }
+        .testimonial blockquote {
+            font-style: italic;
+            margin-bottom: 1rem;
+        }
+        .testimonial .name {
+            font-weight: bold;
+        }
+        #contact {
+            padding: 4rem 2rem;
+            background-color: #f8f9fa;
+            text-align: center;
+        }
+        #contact h2 {
+            font-size: 2.5rem;
+            margin-bottom: 2rem;
+        }
+        .contact-info {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .contact-item {
+            background: white;
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        .contact-item h3 {
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+        }
+        footer {
+            background-color: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 1rem 0;
+        }
+        @media (max-width: 768px) {
+            #hero h1 {
+                font-size: 2rem;
+            }
+            #hero p {
+                font-size: 1rem;
+            }
+            nav ul {
+                flex-direction: column;
+                gap: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Properties</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section id="hero">
+            <h1>Discover Your Dream Home</h1>
+            <p>Experience luxury living in our exclusive real estate developments. From stunning villas to modern apartments, find the perfect property that matches your lifestyle.</p>
+            <a href="#" class="cta-button">Explore Properties</a>
+        </section>
+        <section id="features">
+            <h2>Our Key Features</h2>
+            <div class="features-grid">
+                <div class="feature">
+                    <img src="https://via.placeholder.com/80x80/3498db/ffffff?text=🏙️" alt="Prime Location Icon">
+                    <h3>Prime Locations</h3>
+                    <p>Strategically located in the heart of the city with easy access to amenities, schools, and transportation.</p>
+                </div>
+                <div class="feature">
+                    <img src="https://via.placeholder.com/80x80/e74c3c/ffffff?text=🏊" alt="Amenities Icon">
+                    <h3>World-Class Amenities</h3>
+                    <p>Enjoy state-of-the-art facilities including swimming pools, gyms, and landscaped gardens.</p>
+                </div>
+                <div class="feature">
+                    <img src="https://via.placeholder.com/80x80/27ae60/ffffff?text=🏗️" alt="Modern Design Icon">
+                    <h3>Modern Design</h3>
+                    <p>Crafted with contemporary architecture and sustainable materials for a luxurious yet eco-friendly living.</p>
+                </div>
+                <div class="feature">
+                    <img src="https://via.placeholder.com/80x80/f39c12/ffffff?text=🔒" alt="Security Icon">
+                    <h3>24/7 Security</h3>
+                    <p>Advanced security systems and on-site personnel ensure peace of mind for you and your family.</p>
+                </div>
+            </div>
+        </section>
+        <section id="testimonials">
+            <h2>What Our Clients Say</h2>
+            <div class="testimonials-grid">
+                <div class="testimonial">
+                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=80&q=80" alt="John Doe">
+                    <div class="rating">★★★★★</div>
+                    <blockquote>"This property exceeded all our expectations. The attention to detail and quality of construction is outstanding."</blockquote>
+                    <div class="name">John Doe</div>
+                </div>
+                <div class="testimonial">
+                    <img src="https://images.unsplash.com/photo-1494790108755-2616b612b786?ixlib=rb-4.0.3&auto=format&fit=crop&w=80&q=80" alt="Jane Smith">
+                    <div class="rating">★★★★★</div>
+                    <blockquote>"Living here has been a dream come true. The community is welcoming and the amenities are top-notch."</blockquote>
+                    <div class="name">Jane Smith</div>
+                </div>
+                <div class="testimonial">
+                    <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-4.0.3&auto=format&fit=crop&w=80&q=80" alt="Mike Johnson">
+                    <div class="rating">★★★★☆</div>
+                    <blockquote>"Great investment opportunity. The location is perfect and the property value has appreciated significantly."</blockquote>
+                    <div class="name">Mike Johnson</div>
+                </div>
+            </div>
+        </section>
+        <section id="contact">
+            <h2>Contact Us</h2>
+            <div class="contact-info">
+                <div class="contact-item">
+                    <h3>Address</h3>
+                    <p>123 Victoria Island<br>Lagos, Nigeria</p>
+                </div>
+                <div class="contact-item">
+                    <h3>Phone</h3>
+                    <p>+234 801 234 5678</p>
+                </div>
+                <div class="contact-item">
+                    <h3>Email</h3>
+                    <p>info@rafster.com</p>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2023 Rafster. All rights reserved.</p>
+    </footer>
+</body>
+</html>
